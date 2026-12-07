@@ -1,7 +1,7 @@
 <div align="center">
 
 <div align="center">
-  <img src="https://files.catbox.moe/0vdc9d.png" width="600">
+  <img src="https://files.catbox.moe/7w7w8o.png" width="600">
   
 · · ────── ꒰ঌ·✦·໒꒱ ────── · · 
   
