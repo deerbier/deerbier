@@ -2,7 +2,6 @@
 
 <div align="center">
   <img src="https://files.catbox.moe/0vdc9d.png" width="600">
-<img src="" width="600">
   
 · · ────── ꒰ঌ·✦·໒꒱ ────── · · 
   
